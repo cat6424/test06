@@ -1,0 +1,71 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Fascinate&family=Limelight&family=Niconne&family=Ranchers&display=swap');
+body{  font-family: "Limelight", sans-serif;}
+
+.container{display: flex;justify-content: flex-end;}
+
+.header{position: fixed;z-index: 5; width: 400px;height: 100vh;left: 0;top: 0;background: linear-gradient(60deg,rgb(129, 255, 223),#ebc0f3,rgb(255, 58, 245));color: #fff2fa;display: flex;flex-direction: column;justify-content: space-between;box-sizing: border-box;padding: 30vh 50px 10vh;transition: all 0.5s;}
+
+.title>p:nth-child(1){font-size: 50px;font-weight: bold;}
+.line{width: 200px;border-top: 2px solid #fff;margin: 20px 0;}
+.line>p:nth-child(3){letter-spacing: 20px;}
+.sns{display: flex;justify-content: space-around;}
+/*header 미디어 쿼리*/
+@media all and (max-width:1599px){
+ .header{width: 350px;}
+}
+@media all and (max-width:1200px){
+ .title>p:nth-child(3),.line,.sns{display: none;}
+ .header{width: 100%;height:80px;position: absolute;padding: 0 50px;justify-content: center;}
+ .title>p:nth-child(1){font-size: 30px;}
+}
+
+.main{width: calc(100% - 400px); min-height: 100vh;background-color: rgba(235, 192, 243, 0.5);  box-sizing: border-box;padding: 20px;}
+.btns{display: flex;justify-content: flex-end;margin: 20px 0;}
+.btns>li{width: 80px;line-height: 25px;text-align: center;background-color: #fff;border-radius: 5px;margin:0 5px;font-size: 12px;color: #666;cursor: pointer;box-shadow: rgba(0, 0, 0, 0.1);}
+.btns>li.active{background: linear-gradient(60deg, #ebc0f3,rgb(255, 104, 247));box-shadow: rgba(0, 0, 0, 0.1);color: #fff;}
+
+.contents{display: flex;flex-wrap: wrap;}
+.box{width: 20%;box-sizing: border-box;padding: 5px;}
+.inner{background-color: #fff;box-sizing: border-box;padding: 15px;border-radius: 5px;box-shadow: rgba(0, 0, 0, 0.1);}
+.inner>a{display: block;}
+.inner img{width: 100%;}
+.inner p:nth-of-type(1){line-height: 200%;color: #797979;}
+.inner p:nth-of-type(2){font-size: 11px;font-family: Arial;margin-bottom: 10px;color: #868686;}
+/*main 미디어쿼리*/
+@media all and (max-width:1599px){
+ .main{width: calc(100% - 350px);}
+ .box{width: 25%;}
+}
+@media all and (max-width:1200px){
+ .main{width: 100%;padding-top: 80px;}
+}
+@media all and (max-width:900px){
+ .box{width: 33.3%;}
+}
+@media all and (max-width:680px){
+ .box{width: 50%;}
+ 
+}
+@media all and (max-width:540px){
+ .box{width: 100%;margin-bottom: 20px;}
+ 
+}
+
+
+/*햄버거메뉴*/
+@media all and (max-width:560px){
+.m_btn{position: absolute;top: 25%;right: 5%;}/*햄버거버튼만드는법 m_btn 3줄*/
+.m_btn{display: flex;flex-direction: column;justify-content: center;align-items: center;background: none;}
+.m_btn>span{width: 20px;border-top: 3px solid #fff;margin: 3px 0;}
+.m_nav{position: absolute;top: 70px;background-color:skyblue;width: 100%;left: 0;}
+.m_gnb{display: flex;justify-content: space-evenly;align-items: center;height: 55px;}
+}
+
+@media all and (min-width:1025px){
+.mobile{display: none;} 
+}
+
+
+
+
